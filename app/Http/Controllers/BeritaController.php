@@ -10,7 +10,7 @@ class BeritaController extends Controller
     public function index() : View
     {
         $berita = Berita::latest()->paginate(10);
-        return View(('berita.index'), compact('berita'));
+        return View(('berita'), compact('berita'));
         
     }
 }
