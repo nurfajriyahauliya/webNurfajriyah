@@ -10,7 +10,7 @@
     <title>SMK 4 Tasikmalaya</title>
     <style>
         .Konsentrasi{
-            background-color:  rgb(45, 91, 219);
+            background-color:  rgb(45, 101, 255);
             padding: 20px;
         }
     </style>

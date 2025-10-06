@@ -1,8 +1,53 @@
 <x-header/>
     <div class="col-lg-12 text-center mt-5">
-        <h2 class="text-primary">Profil</h2>
+        <h2 class="text-primary">Profil Sekolah</h2>
     </div>
     
+    <div class="container mt-5">
+        <div class="d-flex flex-column flex-md-row pt-5 gap-5 align-items-center">
+            <img src="../galeri/logo.png" width="20%" alt="Logo SMK Negeri 4 Tasikmalaya">
+                <table class="table table-bordered">
+                    <tbody>
+                        <tr>
+                            <th>Nama Sekolah</th>
+                            <td>SMKN 4 Kota Tasikmalaya</td>
+                        </tr>
+                        <tr>
+                            <th>NPSN</th>
+                            <td>20276063</td>
+                        </tr>
+                        <tr>
+                            <th>Alamat</th>
+                            <td>Jl Depok RT 02 RW 05, Kelurahan Sukamenak, Kecamatan Purbaratu, Kota Tasikmalaya, Provinsi Jawabarat</td>
+                        </tr>
+                        <tr>
+                            <th>Telp/faks</th>
+                            <td>(0265) 7528981</td> 
+                        </tr>
+                        <tr>
+                            <th>Email</th>
+                            <td>info@smkn4-tsm.sch.id</td>
+                        </tr>
+                        <tr>
+                            <th>Tahun Berdiri/Beroperasi</th>
+                            <td>2010</td>
+                        </tr>
+                        <tr>
+                            <th>Nomor SK Pendirian</th>
+                            <td>420/9/SK-BPPT/2012</td>
+                        </tr>
+                        <tr>
+                            <th>Tanggal SK Pendirian</th>
+                            <td>06 Februari 2012</td>
+                        </tr>
+                        <tr>
+                            <th>Kepemilikan</th>
+                            <td>Pemerintah Daerah</td>
+                        </tr>
+                    </tbody>
+                </table>
+        </div>
+    </div>
 
     <!-- Sejarah Sekolah -->
     <footer class="text-center text-dark py-3 mt-5">
@@ -10,26 +55,28 @@
         <h2 class="text-primary mb-4">Sejarah Sekolah</h2>
         <div class="row justify-content-center">
         <div class="col-md-10">
-        <p style="text-align: justify;">
-            Sejalan dengan Program Pemerintah di bidang pendidikan Menengah Kejuruan pada saat itu yakni pemerataan akses, 
+        <p class="mt-4" style="text-align: justify;">
+            Sejalan dengan Program Pemerintah dibidang pendidikan Menengah Kejuruan pada saat itu yakni pemerataan akses 
             ditambah pula dengan banyaknya keinginan masyarakat yang mengharapkan adanya SMK Negeri di daerah Kecamatan 
-            Purbaratu Kota Tasikmalaya, terutama untuk menampung tamatan dari SLTP yang ingin melanjutkan ke SMK maka beberapa 
-            tokoh masyarakat, unsur pejabat pemerintah di Kecamatan Purbaratu Kota Tasikmalaya mengusulkan kepada pemerintah
-            Kota Tasikmalaya dan Pemerintah Provinsi Jawa Barat agar berdirinya SMK Negeri di Kecamatan Purbaratu Kota Tasikmalaya. 
-            Setelah melalui perjuangan yang sangat panjang dari berbagai pihak, khususnya Disdik Kota Tasikmalaya dan pihak-pihak 
-            terkait lainnya sesuai prosedur dan ketentuan yang berlaku pada waktu itu, dengan mengucapkan syukur Alhamdulillah, akhirnya 
-            pada tahun pelajaran 2010/2011 SMK Negeri 4 Tasikmalaya mulai berdiri. Pada awalnya membuka Kompetensi Keahlian Teknik 
-            Komputer dan Jaringan dengan pendaftar peserta Didik Baru saat itu berjumlah 44 orang. 
-            Tempat belajar menumpang di SMP Negeri 17 Kota Tasikmalaya, dan sekolah induknya adalah SMK Negeri 2 Kota Tasikmalaya. 
-            Untuk tenaga pendidik dan tenaga kependidikan masih dibantu sepenuhnya oleh kedua sekolah tersebut. Pada tahun 2012, 
-            keluarlah surat Izin Pendirian berdasarkan keputusan Kepala Badan Pelayanan Perizinan Terpadu Kota Tasikmalaya 
-            No. 420/9/SK-BPPT/2012 Tanggal 06 Februari 2012.
-        </p>
+            Purbaratu Kota Tasikmalaya, terutama untuk menampung tamatan dari SLTP yang ingin melanjutkan ke SMK maka 
+            beberapa tokoh masyarakat, unsur pejabat pemerintah di Kecamatan Purbaratu Kota Tasikmalaya mengusulkan kepada
+            pemerintah Kota Tasikmalaya dan Pemerintah Provinsi Jawa Barat, agar berdirinya SMK Negeri di Kecamatan Purbaratu
+            Kota Tasikmalaya. <br> </p>
+
+        <p class="mt-4" style="text-align: justify;" >Setelah melalui perjuangan yang sangat panjang dari berbagai pihak khususnya Disdik Kota Tasikmalaya dan 
+            pihak-pihak terkait lainnya sesuai prosedur dan ketentuan yang berlaku pada waktu itu dengan mengucapkan syukur
+            Alhamdulillah akhirnya pada tahun pelajaran 2010/2011 SMK Negeri 4 Tasikmalaya mulai berdiri, pada awalnya 
+            membuka Kompetensi Keahlian Teknik Komputer dan Jaringan dengan pendaftar peserta Didik Baru pada waktu itu 
+            berjumlah 44 orang. Pada awalnya tempat belajar menumpang di SMP Negeri 17 Kota Tasikmalaya, dan sekolah induknya 
+            adalah SMK Negeri 2 Kota Tasikmalaya, Untuk Tenaga pendidik dan Tenaga Kependidikan masih dibantu sepenuhnya oleh 
+            kedua sekolah tersebut. <br> </p>
+           <p class="mt-4" style="text-align: justify;"> Pada tahun 2012 keluarlah surat Izin Pendirian berdasarkan keputusan kepala Badan Pelayanan Perizinan Terpadu Kota Tasikmalaya No. 420/9/SK-BPPT/2012 Tanggal 06 Februari 2012. <br> </p>
         </div>
         </div>
     </div>
     <!-- Tutup Sejarah Sekolah -->
     </footer>
+
     <footer class="text-center text-dark py-3 mt-5">
     <div class="container mt-4">
         <h2 class="text-primary mb-4">Visi</h2>
@@ -68,44 +115,7 @@
     </div>
     </footer>
 
-    <div class="container mt-5">
-        <div class="d-flex flex-column flex-md-row pt-5 gap-5 align-items-center">
-            <img src="../galeri/logo.png" width="20%" alt="Logo SMK Negeri 4 Tasikmalaya">
-                <table class="table table-bordered">
-                    <tbody>
-                        <tr>
-                            <th>Nama Sekolah</th>
-                            <td>SMKN 4 Kota Tasikmalaya</td>
-                        </tr>
-                        <tr>
-                            <th>NPSN</th>
-                            <td>20276063</td>
-                        </tr>
-                        <tr>
-                            <th>Nomor Statistik Sekolah</th>
-                            <td>401327810004</td> 
-                        </tr>
-                        <tr>
-                            <th>Jalan</th>
-                            <td>Jl. Depok RT 02 RW 05</td>
-                        </tr>
-                        <tr>
-                            <th>Kelurahan</th>
-                            <td>Sukamenak</td>
-                        </tr>
-                        <tr>
-                            <th>Kecamatan</th>
-                            <td>Purbaratu</td>
-                        </tr>
-                        <tr>
-                            <th>Kota</th>
-                            <td>Tasikmalaya</td>
-                        </tr>
-                    </tbody>
-                </table>
-        </div>
-    </div>
-
+    
 
     
     
