@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\BeritaController;
 use App\Http\Controllers\EkstrakulikulerController;
+
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -21,6 +22,9 @@ Route::get('/berita', function () {
 });
 
 Route::get('/berita', [BeritaController::class, 'index']);
-Route::get('/ekstrakulikuler', [EkstrakulikulerController::class, 'index']);
+
+//Rute Ekskul
+Route::resource('ekskul', EkstrakulikulerController::class);
+Route::get('/ekstrakurikuler', [EkstrakulikulerController::class, 'ekstrakurikuler'])->name('ekstrakurikuler');
 
  
