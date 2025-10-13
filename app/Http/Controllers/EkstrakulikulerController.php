@@ -41,7 +41,7 @@ class EkstrakulikulerController extends Controller
         return redirect()->route('ekskul.index')->with('success', 'Ekstrakurikuler berhasil ditambahkan');
     }
 
-    public function ekstrakurikuler()
+    public function Eskul()
     {
         $ekskuls = eskul::orderBy('created_at', 'desc')->get();
         return view('ekstrakurikuler', compact('ekskuls'));
