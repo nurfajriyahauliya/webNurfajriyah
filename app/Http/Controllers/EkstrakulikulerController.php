@@ -7,6 +7,7 @@ use App\Models\eskul;
 
 class EkstrakulikulerController extends Controller
 {
+    
     public function index()
     {
         $ekskuls = eskul::orderBy('created_at', 'desc')->get();
@@ -33,9 +34,9 @@ class EkstrakulikulerController extends Controller
         }
 
         eskul::create([
-            'foto' => $path ? basename($path) : null,
-            'nama' => $request->nama,
-            'deskripsi' => $request->deskripsi
+            'gambar' => $path ? basename($path) : null,
+            'judul' => $request->nama,
+            'isi' => $request->deskripsi
         ]);
 
         return redirect()->route('ekskul.index')->with('success', 'Ekstrakurikuler berhasil ditambahkan');
@@ -44,6 +45,6 @@ class EkstrakulikulerController extends Controller
     public function Eskul()
     {
         $ekskuls = eskul::orderBy('created_at', 'desc')->get();
-        return view('ekstrakurikuler', compact('ekskuls'));
+        return view('ekstrakulikuler', compact('ekskuls'));
     }
 }

@@ -1,12 +1,15 @@
 <x-header/>
 
     <!-- Banner -->
-    <div class="container-fluid banner">
+    {{-- <div class="container-fluid banner">
         <div class="container text-center">
             <h1 class="mt-5">SMKN 4 Tasikmalaya</h1>
         </div>
-    </div>
+    </div> --}}
     <!-- Tutup Banner -->
+    <div class="banner ">
+        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/hutri6.BZtxtdzV.png" width="100%"  height="auto" alt="">
+    </div>
 
     <!-- data statistik -->
     <div class="row data text-primary m-4 justify-content-center my-5">
@@ -58,8 +61,8 @@
             <div class="col-md-8">
                 <div class="card-body">
                     <h2 class="text-center Konsentrasi text-white">Sambutan kepala sekolah</h2>
-                    <p class="mt-4" style="text-align: justify;">
-                    Assalamualaikum Warahmatullahi Wabarakatuh <br> </p>
+                    <h6 style="text-align: justify;">
+                    Assalamualaikum Warahmatullahi Wabarakatuh <br> </h6>
                     <p class="mt-4">
                     Segala puji dan syukur kita panjatkan kehadirat Allah SWT, semoga kita semua ada dalam lindungan-Nya.
                     Dan atas perkenan-Nya pula kami dapat menghadirkan website SMK Negeri 4 Tasikmalaya ini. Kami berharap
@@ -71,8 +74,8 @@
                     <p class="mt-4"> Akhirnya, saya mengucapkan terimakasih yang sebesar-besarnya kepada semua pihak yang tidak dapat disebutkan
                     satu segala bantuan dan persatu atas fasilitasnya yang telah diberikan semoga semua yang kita lakukan bermanfaat
                     bagi masyarakat <br> </p>
-                    <p class="mt-4"> Wassalamu'alaikum Warahmatullahi Wabarakatuh.
-                    </p>
+                    <h6 class="mt-4"> Wassalamu'alaikum Warahmatullahi Wabarakatuh.
+                    </h6>
                 </div>
             </div>
         </div>
@@ -87,6 +90,7 @@
             </div>
         </div>
         <div class="row justify-content-center mt-5">
+
         <div class="col-md-5 mb-3"> <!--PPLG-->
             <div class="card h-100">
                 <div class="row g-0">
@@ -186,8 +190,47 @@
         </div> 
     </div>  <!-- Tutup Jurusan -->
 
+    <div class="container mt-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-12 text-center">
+            <h2 class="Konsentrasi text-white">prestasi</h2><br>
+            </div>
+        </div>
+
+
+        <div class="container">
+            <div class="row mt-3 justify-content-center">
+                <div class="col-md-3" >
+                    <div class="card bg-light rounded-4" >
+                        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/lksotomotif.mU-EakL1.jpg" class="card-img-top p-2 rounded-4" alt="">
+                        <div class="card-body text-center p-2 mt-1 mb-2" >
+                            <h5 class="mt-3">Juara 1</h5>
+                            <p class="mt-3 fw-normal" >LKS Otomotif Tingkat Kota Tasikmalaya Bidang Lomba Motorcyrcle Repair &amp; Maintenance Tahun 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3" >
+                    <div class="card bg-light rounded-4" >
+                        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/silatpd.D3TNjHGL.jpg" class="card-img-top p-2 rounded-4" alt="">
+                        <div class="card-body text-center p-2 mt-1 mb-2" >
+                            <h5 class="mt-3">Juara Umum  2</h5>
+                            <p class="mt-3 fw-normal" >Silat Perisai Diri Wali Kota Tasikmalaya Cup Tahun 2023</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3" >
+                    <div class="card bg-light rounded-4" >
+                        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/02snatletik.DEkCU6GS.jpg" class="card-img-top p-2 rounded-4" alt="">
+                        <div class="card-body text-center p-2 mt-1 mb-2" >
+                            <h5 class="mt-3">Juara 3</h5>
+                            <p class="mt-3 fw-normal" >Atletik (Panca Lomba) Putra O2SN SMK Tingkat Jawa Barat 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>    
+    </div>
+
+
+    
 <x-footer/>
-
-
-</body>
-</html>

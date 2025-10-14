@@ -107,6 +107,6 @@ class EskulSeeder extends Seeder
         ];
 
         DB::table('eskuls')->insert($eskul);
-        // DB::table('eskuls')->truncate($eskul);
+        //DB::table('eskuls')->truncate($eskul);
     }
 }

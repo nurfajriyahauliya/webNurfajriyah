@@ -7,7 +7,8 @@
         <p class="card-text"><small class="text-muted">Sekolah kami memiliki beberapa Ekstrakulikuler yang tersedia</small></p>
     </div>
     <div class="row justify-content-center mt-5">
-        @foreach ($eskul as $item )  
+        @foreach ($ekskuls as $item)
+  
         <div class="col-md-5 mb-3"> 
             <div class="card h-100">
                 <div class="row g-0">
@@ -29,4 +30,5 @@
         @endforeach
     </div>
     </div>
+
     <x-footer/>
